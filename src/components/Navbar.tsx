@@ -19,7 +19,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   return (
-    <header className="sticky top-0 z-50 border-b border-grape-100 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-grape-100 bg-white">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
         <Link href="/" className="flex items-center gap-3" aria-label="Mirpur Language Institute — home">
           <Image src="/logo.png" alt="Mirpur Language Institute logo" width={52} height={52} className="h-12 w-12 rounded-full ring-2 ring-grape-200" priority />
