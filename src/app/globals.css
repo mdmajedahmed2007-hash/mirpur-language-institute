@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --grape:#5B21B6; --magenta:#C026D3; }
+html { scroll-behavior: auto; }
+html, body { overflow-x: clip; }
+body { @apply bg-white text-ink font-sans antialiased; }
+::selection { background:#C026D3; color:#fff; }
+::-webkit-scrollbar { width:10px; }
+::-webkit-scrollbar-track { background:#EDE9FE; }
+::-webkit-scrollbar-thumb { background:#6D28D9; border-radius:8px; }
+
+.text-outline { -webkit-text-stroke:1.5px rgba(255,255,255,.35); color:transparent; }
+.text-outline-grape { -webkit-text-stroke:1.5px rgba(91,33,182,.25); color:transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+  html { scroll-behavior:auto; }
+}
+input, select, textarea { @apply outline-none; }
+input:focus, select:focus, textarea:focus { border-color:#6D28D9 !important; box-shadow:0 0 0 3px rgba(109,40,217,.15); }
